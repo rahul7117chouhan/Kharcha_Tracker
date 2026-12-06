@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5A4FFF"/>
+      <stop offset="1" stop-color="#24199B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.3" cy="0.25" r="0.9">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="0.6" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="40" height="40" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="3" fill="#FFFFFF" fill-opacity="0.10"/>
+    </pattern>
+    <g id="rupee" fill="none" stroke-width="78" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M320 330 H700"/>
+      <path d="M320 452 H700"/>
+      <path d="M500 330 C656 330 656 562 500 562 H330 L624 812"/>
+    </g>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <rect width="1024" height="1024" fill="url(#dots)"/>
+  <rect width="1024" height="1024" fill="url(#glow)"/>
+  <circle cx="512" cy="512" r="348" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="10"/>
+  <g transform="translate(0,-46)">
+    <use href="#rupee" stroke="#120A66" stroke-opacity="0.35" transform="translate(0,22)"/>
+    <use href="#rupee" stroke="#FFFFFF"/>
+  </g>
+  <circle cx="813" cy="338" r="30" fill="#2FD6B5"/>
+  <circle cx="211" cy="686" r="30" fill="#FF6B86"/>
+</svg>
