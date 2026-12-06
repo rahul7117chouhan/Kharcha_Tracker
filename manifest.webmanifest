@@ -1,0 +1,16 @@
+{
+  "name": "Kharcha Diary",
+  "short_name": "Kharcha",
+  "description": "Roz ka kharcha aur aamdani ka simple tracker",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#3A2FD1",
+  "theme_color": "#3A2FD1",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
